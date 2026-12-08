@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Courses and Enrolment | Glide Skating Learning Academy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="index.html">Glide<span>.</span> Skating Academy</a>
+  <div class="tools"><button id="menuBtn" class="ghost" aria-label="Toggle menu">Menu</button><button id="themeBtn" class="ghost">Light/Dark</button></div>
+  <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="techniques.html">Techniques</a><a href="levels.html">Levels</a><a href="safety.html">Safety</a><a href="courses.html" class="active" aria-current="page">Courses &amp; Enrol</a><a href="xml.html">XML Data</a></nav>
+</header>
+<main>
+  <h1>Courses and enrolment</h1>
+  <div class="scroll"><table>
+    <thead><tr><th scope="col">Course</th><th scope="col">Level</th><th scope="col">Duration</th><th scope="col">Fee (₹)</th></tr></thead>
+    <tbody>
+      <tr><td>First Glide</td><td>Beginner</td><td>4 weeks</td><td>2500</td></tr>
+      <tr><td>Edge and Turn</td><td>Intermediate</td><td>6 weeks</td><td>3500</td></tr>
+      <tr><td>Spin and Speed</td><td>Advanced</td><td>8 weeks</td><td>4500</td></tr>
+    </tbody>
+  </table></div>
+  <div class="row">
+    <section class="card"><h2>Fee calculator</h2>
+      <form id="calc">
+        <label for="course">Course</label>
+        <select id="course"><option value="">Select a course</option><option value="2500">First Glide (₹2500)</option><option value="3500">Edge and Turn (₹3500)</option><option value="4500">Spin and Speed (₹4500)</option></select>
+        <label for="students">Number of students (10% off for 2 or more)</label>
+        <input id="students" type="number" value="1" min="1" max="10">
+        <label class="inline"><input id="gear" type="checkbox"> Rent gear (₹300 per student)</label>
+        <p><button type="submit">Calculate total</button></p>
+      </form>
+      <p id="total" class="result" aria-live="polite" style="margin-top:0">&nbsp;</p>
+    </section>
+    <section class="card"><h2>Enrol online</h2>
+      <form id="enrol" novalidate>
+        <label for="fname">Full name</label><input id="fname" type="text"><span id="e-fname" class="err"></span>
+        <label for="email">Email</label><input id="email" type="email"><span id="e-email" class="err"></span>
+        <label for="phone">Mobile number</label><input id="phone" type="tel" maxlength="10"><span id="e-phone" class="err"></span>
+        <label for="age">Age</label><input id="age" type="number"><span id="e-age" class="err"></span>
+        <label for="level">Level</label><select id="level"><option value="">Select level</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select><span id="e-level" class="err"></span>
+        <label class="inline"><input id="terms" type="checkbox"> I have read the safety rules</label><span id="e-terms" class="err"></span>
+        <p><button type="submit">Send enrolment</button></p>
+      </form>
+      <p id="done" class="ok" hidden></p>
+    </section>
+  </div>
+</main>
+<footer>
+  <p>&copy; <span id="year"></span> Glide Skating Learning Academy. Web Technology Lab project (34261107).</p>
+  <p>Student: Sagar Lalwani | Enrolment No.: BTTC26O1113 | MITS Gwalior</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

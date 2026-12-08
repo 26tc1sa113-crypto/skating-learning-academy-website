@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<academy name="Glide Skating Learning Academy">
+  <courses>
+    <course level="Beginner"><name>First Glide</name><duration>4 weeks</duration><fee>2500</fee></course>
+    <course level="Intermediate"><name>Edge and Turn</name><duration>6 weeks</duration><fee>3500</fee></course>
+    <course level="Advanced"><name>Spin and Speed</name><duration>8 weeks</duration><fee>4500</fee></course>
+  </courses>
+  <techniques>
+    <technique level="Beginner"><name>Basic Stance</name></technique>
+    <technique level="Beginner"><name>T-Stop</name></technique>
+    <technique level="Intermediate"><name>Crossovers</name></technique>
+    <technique level="Advanced"><name>Spin</name></technique>
+  </techniques>
+  <safety>
+    <rule>Always wear a helmet</rule>
+    <rule>Wear wrist guards, knee pads and elbow pads</rule>
+  </safety>
+</academy>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skating Techniques | Glide Skating Learning Academy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="index.html">Glide<span>.</span> Skating Academy</a>
+  <div class="tools"><button id="menuBtn" class="ghost" aria-label="Toggle menu">Menu</button><button id="themeBtn" class="ghost">Light/Dark</button></div>
+  <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="techniques.html" class="active" aria-current="page">Techniques</a><a href="levels.html">Levels</a><a href="safety.html">Safety</a><a href="courses.html">Courses &amp; Enrol</a><a href="xml.html">XML Data</a></nav>
+</header>
+<main>
+  <h1>Skating techniques</h1>
+  <p>Filter by level or search for a skill.</p>
+  <div class="filters" role="group" aria-label="Filter techniques">
+    <button class="on" data-level="All">All</button><button data-level="Beginner">Beginner</button><button data-level="Intermediate">Intermediate</button><button data-level="Advanced">Advanced</button>
+    <label for="search" class="tag">Search</label><input id="search" type="search" placeholder="e.g. stop" style="max-width:220px">
+  </div>
+  <p id="count" aria-live="polite"></p>
+  <section id="techList" class="row"><article class="card" data-level="Beginner"><span class="tag">Beginner</span><h3>Basic Stance and Balance</h3><p>Knees bent, weight over the middle of the skates, arms forward. Practise standing and marching on the spot.</p></article><article class="card" data-level="Beginner"><span class="tag">Beginner</span><h3>Forward Stride</h3><p>Push out to the side, glide on one foot, then bring the pushing foot back. Alternate smoothly.</p></article><article class="card" data-level="Beginner"><span class="tag">Beginner</span><h3>T-Stop</h3><p>Glide on one foot and drag the other behind it at a right angle to slow down and stop.</p></article><article class="card" data-level="Beginner"><span class="tag">Beginner</span><h3>Falling and Getting Up</h3><p>Fall forward onto knee pads, then rise to one knee and stand. Learn this before speed.</p></article><article class="card" data-level="Intermediate"><span class="tag">Intermediate</span><h3>Crossovers</h3><p>Cross the outside foot over the inside foot while turning, to keep speed on a curve.</p></article><article class="card" data-level="Intermediate"><span class="tag">Intermediate</span><h3>Backward Skating</h3><p>Push with a C-shaped motion of both feet while looking over your shoulder.</p></article><article class="card" data-level="Intermediate"><span class="tag">Intermediate</span><h3>Slalom Weaving</h3><p>Weave between cones using edge control and quick weight shifts.</p></article><article class="card" data-level="Advanced"><span class="tag">Advanced</span><h3>Spin</h3><p>Rotate on one foot with tucked arms. Needs strong balance and core control.</p></article><article class="card" data-level="Advanced"><span class="tag">Advanced</span><h3>Jump and Landing</h3><p>Take off from a bent knee, rotate in the air and land softly on one foot.</p></article><article class="card" data-level="Advanced"><span class="tag">Advanced</span><h3>Speed Skating Push</h3><p>Long, low, powerful strides with a full side push and arm swing.</p></article></section>
+</main>
+<footer>
+  <p>&copy; <span id="year"></span> Glide Skating Learning Academy. Web Technology Lab project (34261107).</p>
+  <p>Student: Sagar Lalwani | Enrolment No.: BTTC26O1113 | MITS Gwalior</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
